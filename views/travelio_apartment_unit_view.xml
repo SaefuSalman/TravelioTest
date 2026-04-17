@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+  <data>
+
+    <record id="travelio_apartment_unit_view_form" model="ir.ui.view">
+      <field name="name">travelio.apartment.unit.view.form</field>
+      <field name="model">travelio.apartment.unit</field>
+      <field name="arch" type="xml">
+        <form string="Travelio Apartment Unit">
+          <header>
+            <button string="Request Booking" name="action_request_booking" type="object"
+              class="oe_highlight" />
+          </header>
+          <sheet>
+            <group>
+              <field name="name" />
+              <field name="building_name" />
+              <field name="active" invisible="1" />
+            </group>
+          </sheet>
+        </form>
+      </field>
+    </record>
+
+    <record id="travelio_apartment_unit_view_tree" model="ir.ui.view">
+      <field name="name">travelio.apartment.unit.view.tree</field>
+      <field name="model">travelio.apartment.unit</field>
+      <field name="arch" type="xml">
+        <tree string="Travelio Apartment Unit">
+          <field name="name" />
+          <field name="building_name" />
+          <field name="active" invisible="1" />
+        </tree>
+      </field>
+    </record>
+
+    <record id="travelio_apartment_unit_action" model="ir.actions.act_window">
+      <field name="name">Travelio Apartment Unit</field>
+      <field name="res_model">travelio.apartment.unit</field>
+      <field name="view_mode">tree,form</field>
+      <field name="help" type="html">
+        <h1>Kosong</h1>
+      </field>
+    </record>
+
+  </data>
+
+
+</odoo>

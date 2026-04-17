@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <data>
+
+        <record id="travelio_apartment_booking_view_form" model="ir.ui.view">
+            <field name="name">travelio.apartment.booking.view.form</field>
+            <field name="model">travelio.apartment.booking</field>
+            <field name="arch" type="xml">
+                <form string="Travelio Apartment Booking">
+                    <header>
+                        <button string="Hold" name="action_hold" type="object" class="oe_highlight"
+                            invisible="state != 'draft'" />
+                        <button string="Confirm" name="action_confirm" type="object"
+                            class="oe_highlight" invisible="state != 'hold'" />
+                        <button string="Cancel" name="action_cancel" type="object"
+                            class="oe_highlight" invisible="state != 'hold'" />
+                        <button string="Expire" name="action_expire" type="object"
+                            class="oe_highlight" invisible="state != 'hold'" />
+                        <field name="state" widget="statusbar"
+                            statusbar_visible="draft,hold,confirmed,cancelled,expired" />
+                    </header>
+
+                    <sheet>
+                        <group>
+                            <field name="name" />
+                            <field name="customer_id" />
+                            <field name="unit_id" />
+                            <field name="checkin_date" />
+                            <field name="checkout_date" />
+                            <field name="hold_expired_at" />
+                            <field name="cancel_reason" />
+                        </group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+        <record id="travelio_apartment_booking_view_tree" model="ir.ui.view">
+            <field name="name">travelio.apartment.booking.view.tree</field>
+            <field name="model">travelio.apartment.booking</field>
+            <field name="arch" type="xml">
+                <tree string="Travelio Apartment Booking">
+                    <field name="name" />
+                    <field name="customer_id" />
+                    <field name="unit_id" />
+                    <field name="checkin_date" />
+                    <field name="checkout_date" />
+                    <field name="state" />
+                </tree>
+            </field>
+        </record>
+
+        <record id="travelio_apartment_booking_action" model="ir.actions.act_window">
+            <field name="name">Travelio Apartment Booking</field>
+            <field name="res_model">travelio.apartment.booking</field>
+            <field name="view_mode">tree,form</field>
+            <field name="help" type="html">
+                <h1>Kosong</h1>
+            </field>
+        </record>
+
+    </data>
+
+
+</odoo>

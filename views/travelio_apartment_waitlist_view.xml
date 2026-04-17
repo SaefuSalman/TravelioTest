@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+  <data>
+
+    <record id="travelio_apartment_waitlist_view_form" model="ir.ui.view">
+      <field name="name">travelio.apartment.waitlist.view.form</field>
+      <field name="model">travelio.apartment.waitlist</field>
+      <field name="arch" type="xml">
+        <form string="Travelio Apartment Waitlist">
+          <header>
+            <field name="state" widget="statusbar"
+              statusbar_visible="waiting,promoted,cancelled" />
+          </header>
+          <sheet>
+            <group>
+              <field name="name" />
+              <field name="customer_id" />
+              <field name="unit_id" />
+              <field name="checkin_date" />
+              <field name="checkout_date" />
+              <field name="promoted_booking_id" />
+            </group>
+          </sheet>
+        </form>
+      </field>
+    </record>
+
+    <record id="travelio_apartment_waitlist_view_tree" model="ir.ui.view">
+      <field name="name">travelio.apartment.waitlist.view.tree</field>
+      <field name="model">travelio.apartment.waitlist</field>
+      <field name="arch" type="xml">
+        <tree string="Travelio Apartment Waitlist">
+          <field name="name" />
+          <field name="customer_id" />
+          <field name="unit_id" />
+          <field name="checkin_date" />
+          <field name="checkout_date" />
+          <field name="promoted_booking_id" />
+        </tree>
+      </field>
+    </record>
+
+    <record id="travelio_apartment_waitlist_action" model="ir.actions.act_window">
+      <field name="name">Travelio Apartment Waitlist</field>
+      <field name="res_model">travelio.apartment.waitlist</field>
+      <field name="view_mode">tree,form</field>
+      <field name="help" type="html">
+        <h1>Kosong</h1>
+      </field>
+    </record>
+
+  </data>
+
+
+</odoo>

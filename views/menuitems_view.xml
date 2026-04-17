@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <data>
+
+        <menuitem
+            id="travelio_menu"
+            name="Travelio"
+            sequence="10" />
+
+        <menuitem
+            id="travelio_menu_item"
+            name="Travelio"
+            parent="test_travelio.travelio_menu"
+            sequence="10" />
+
+        <menuitem
+            id="travelio_apartment_unit_menu"
+            name="Travelio Apartment Unit"
+            action="test_travelio.travelio_apartment_unit_action"
+            parent="test_travelio.travelio_menu_item"
+            sequence="10" />
+
+        <menuitem
+            id="travelio_apartment_booking_menu"
+            name="Travelio Apartment Booking"
+            action="test_travelio.travelio_apartment_booking_action"
+            parent="test_travelio.travelio_menu_item"
+            sequence="20" />
+
+        <menuitem
+            id="travelio_apartment_waitlist_menu"
+            name="Travelio Apartment Waitlist"
+            action="test_travelio.travelio_apartment_waitlist_action"
+            parent="test_travelio.travelio_menu_item"
+            sequence="30" />
+
+    </data>
+
+
+</odoo>

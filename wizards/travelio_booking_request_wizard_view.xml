@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <data>
+
+        <record id="view_request_booking_wizard" model="ir.ui.view">
+            <field name="name">request.booking.wizard.form</field>
+            <field name="model">travelio.booking.request.wizard</field>
+            <field name="arch" type="xml">
+                <form string="Request Booking">
+                    <group>
+                        <field name="customer_id" />
+                        <field name="unit_id" />
+                        <field name="checkin_date" />
+                        <field name="checkout_date" />
+                    </group>
+                    <footer>
+                        <button string="Submit" type="object" name="action_submit"
+                            class="btn-primary" />
+                        <button string="Cancel" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+    </data>
+
+
+</odoo>

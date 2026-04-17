@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <data>
+
+        <record id="view_cancel_booking_wizard" model="ir.ui.view">
+            <field name="name">cancel.booking.wizard.form</field>
+            <field name="model">travelio.booking.cancel.wizard</field>
+            <field name="arch" type="xml">
+                <form string="Cancel Booking">
+                    <group>
+                        <field name="booking_id" readonly="1" />
+                        <field name="cancel_reason" required="1" />
+                    </group>
+                    <footer>
+                        <button string="Confirm Cancel" type="object" name="action_confirm_cancel"
+                            class="btn-danger" />
+                        <button string="Close" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+    </data>
+
+
+</odoo>

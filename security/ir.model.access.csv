@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_travelio_apartment_unit,access_travelio_apartment_unit,model_travelio_apartment_unit,,1,1,1,1
+access_travelio_apartment_booking,access_travelio_apartment_booking,model_travelio_apartment_booking,,1,1,1,1
+access_travelio_apartment_waitlist,access_travelio_apartment_waitlist,model_travelio_apartment_waitlist,,1,1,1,1
+access_travelio_booking_request_wizard,access_travelio_booking_request_wizard,model_travelio_booking_request_wizard,,1,1,1,1
+access_travelio_booking_cancel_wizard,access_travelio_booking_cancel_wizard,model_travelio_booking_cancel_wizard,,1,1,1,1

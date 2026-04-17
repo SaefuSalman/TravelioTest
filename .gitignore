@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Odoo
+*.log
+*.pid
+
+# Env
+.env
+venv/
+
+# Mac
+.DS_Store
+
+# VSCode
+.vscode/
+
+# Odoo filestore (PENTING)
+filestore/
