@@ -34,6 +34,8 @@ Long description of module's purpose
         'data/ir_sequence.xml',
         'data/ir_cron.xml',
     ],
+    'installable': True,
+    'application': True,
     # only loaded in demonstration mode
     'demo': [
         'demo/demo.xml',
